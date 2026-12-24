@@ -1,0 +1,5 @@
+Patient ID: P101
+Patient type: RegularPatient
+Notification: Appointment confirmed
+Payment amount: 250.00
+Expected: payment accepted and patient priority printed.
