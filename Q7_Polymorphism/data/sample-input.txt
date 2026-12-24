@@ -1,0 +1,6 @@
+Queue objects:
+P1 = ordinary, expected priority 1
+P2 = senior, expected priority 2
+P3 = emergency, expected priority 3
+Equality test: two QueuePatient instances with ID P1
+Overload calls: register(name), register(name, age)
