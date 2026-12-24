@@ -1,0 +1,13 @@
+Doctors:
+D101, Dr. Meera, General Medicine, fee=500.00
+Slots: 09:00, 09:30, 10:00
+Patients:
+P101, Arun, age=25, ordinary
+P102, Lakshmi, age=67, senior
+P103, Ravi, age=40, emergency
+Bookings:
+P101 at 09:00 in-person
+P102 at 09:30 teleconsultation
+P103 at 10:00 in-person
+Subsidy case: eligible patient receives the prototype 20% subsidy.
+Expected queue order: emergency, senior, ordinary.
