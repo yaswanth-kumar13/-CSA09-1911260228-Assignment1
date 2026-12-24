@@ -5,36 +5,61 @@
 **Course:** CSA09 – Programming in Java  
 **Assignment:** Object-Oriented System Design and Implementation  
 **Scenario:** Community Health-Centre Appointment and Queue Management System  
-**Java version:** Java 21 (confirm with `java -version` on the submission machine)
+**Java version:** JDK 21 (verify locally with `java -version` and `javac -version`).
 
-## Repository structure
+## Repository structure and question-wise result
 
-| Folder | Coverage |
-|---|---|
-| `Q1_Problem_Analysis` | Inputs, outputs, classes, responsibilities and business rules |
-| `Q2_Data_Types` | Data types, arrays, validation and sample data |
-| `Q3_Control_Statements` | Appointment allocation and queue-selection pseudocode |
-| `Q4_Classes_Constructors` | Patient, Doctor, Appointment and Bill class design |
-| `Q5_Static_Members` | Static members, references and object life cycle |
-| `Q6_Inheritance` | Patient hierarchy, constructor order and UML |
-| `Q7_Polymorphism` | Overriding, overloading and dynamic dispatch |
-| `Q8_Abstraction_Interfaces` | Abstract class and interface contracts |
-| `Q9_Encapsulation_Packages` | Packages, access control and validation |
-| `Q10_Integrated_System` | Integrated application, tests and teleconsultation/subsidy extension |
+| Folder | Java source / content | Result demonstrated |
+|---|---|---|
+| `Q1_Problem_Analysis` | `ProblemAnalysis.java`, analysis report, sample data | Prints inputs, outputs, candidate classes, responsibilities and business rules. |
+| `Q2_Data_Types` | `DataRepresentation.java`, sample data | Demonstrates suitable types, arrays, dates/times, BigDecimal and validation. |
+| `Q3_Control_Statements` | `ControlFlowDemo.java`, pseudocode, sample data | Demonstrates slot-conflict handling and emergency/senior/ordinary queue priority. |
+| `Q4_Classes_Constructors` | `ClassDesignDemo.java`, class design, sample data | Demonstrates Patient, Doctor, Appointment, Bill, constructor overloading, this and super. |
+| `Q5_Static_Members` | `StaticLifecycleDemo.java`, sample data | Demonstrates static token/patient counters and object-reference lifetime. |
+| `Q6_Inheritance` | `InheritanceDemo.java`, UML and sample data | Demonstrates a patient hierarchy, constructor chaining and specialised priority. |
+| `Q7_Polymorphism` | `PolymorphismDemo.java`, sample data | Demonstrates overloading, overriding, runtime dispatch, equals and hashCode. |
+| `Q8_Abstraction_Interfaces` | `AbstractionDemo.java`, sample data | Demonstrates an abstract class, two interfaces and default/static interface methods. |
+| `Q9_Encapsulation_Packages` | Packaged Java source under `src/model`, `src/service`, `src/app` | Demonstrates private fields, validated constructors, fee checks and appointment-conflict rejection. |
+| `Q10_Integrated_System` | `src/app/Main.java`, test plan, sample data | Console prototype for registration, booking, priority queue, billing, teleconsultation and subsidy. |
 
-## Compilation and execution
+Each question folder contains its own README, answer/report and sample input data. Java examples are separate from the written explanations. The `data` files document reproducible sample values; most small demonstrations initialise those values in code rather than reading from the keyboard.
 
-The individual question folders contain their own instructions. For the integrated application, open a terminal in the Q10 source directory and follow its README. Confirm the installed JDK using:
+## Compile and execute
+
+Open PowerShell in the required question folder. For Q1–Q8, compile and run the named class:
 
 ```powershell
-java -version
-javac -version
+javac ProblemAnalysis.java
+java ProblemAnalysis
 ```
 
-## Submission evidence
+Replace `ProblemAnalysis` with the Java filename/class name in that folder:
+- Q2: `DataRepresentation`
+- Q3: `ControlFlowDemo`
+- Q4: `ClassDesignDemo`
+- Q5: `StaticLifecycleDemo`
+- Q6: `InheritanceDemo`
+- Q7: `PolymorphismDemo`
+- Q8: `AbstractionDemo`
 
-Test tables record expected and actual outcomes. Screenshots must be captured only after the student runs the programs locally. Do not treat sample output as proof of execution.
+For Q9, from `Q9_Encapsulation_Packages`:
 
-## Academic integrity
+```powershell
+javac -d out src/model/Patient.java src/model/Doctor.java src/model/Appointment.java src/model/Bill.java src/service/AppointmentService.java src/app/Main.java
+java -cp out app.Main
+```
 
-This repository is a working draft for the student's individual assignment. The student must review, execute, understand and be able to explain every submitted program. External sources, if used, must be acknowledged in the report.
+For Q10, from `Q10_Integrated_System`:
+
+```powershell
+javac -d out src/app/Main.java
+java -cp out app.Main
+```
+
+## Testing and submission evidence
+
+Each question README contains a run command and a verification checklist. Q10 includes a test plan with expected outcomes. The sample data and expected results are not claimed as actual execution evidence. The student must compile and run each program locally, record actual results, and add genuine terminal screenshots/output evidence before final submission. No screenshots have been added, as requested.
+
+## Academic integrity and limitations
+
+This repository is a working assignment draft. The student must review, execute, understand and be able to explain every submitted program. The prototypes use in-memory/sample data; they are not a production booking system and do not provide persistent storage, authentication or multi-server concurrency control. Cite any external material used in the final report.
