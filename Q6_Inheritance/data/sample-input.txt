@@ -1,0 +1,4 @@
+Walk-in: P1, Arun
+Appointment: P2, Bala
+Emergency: P3, Charu
+Expected priority values: walk-in=1, appointment=2, emergency=3
