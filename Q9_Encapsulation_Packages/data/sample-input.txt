@@ -1,0 +1,6 @@
+Patient: P101, Anu, age=25
+Doctor ID: D1
+Appointment 1: A1, 2027-01-05, 09:00
+Appointment 2: A2, same doctor/date/time (conflict case)
+Fee validation sample: 300.00 valid; -1.00 invalid
+Expected: first appointment accepted; second appointment rejected as conflict.
