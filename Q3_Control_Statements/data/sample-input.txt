@@ -1,0 +1,10 @@
+Slots:
+09:00 available=false
+09:30 available=true
+Existing booking:
+09:30
+Queue:
+Ordinary, priority=1, token=103
+Emergency, priority=3, token=105
+Senior, priority=2, token=101
+Expected: no slot allocated; Emergency selected next.
