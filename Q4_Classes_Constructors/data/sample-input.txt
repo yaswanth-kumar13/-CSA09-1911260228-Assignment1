@@ -1,0 +1,6 @@
+Patient: P101, Anu, age=25
+Senior patient: P102, Meena, age=67
+Doctor: D101, Dr. Kumar, General Medicine, fee=300.00
+Appointment: A101 links P101 to D101
+Bill: B101 for appointment A101
+Expected payable amount: Rs. 300.00
