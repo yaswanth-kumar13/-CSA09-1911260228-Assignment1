@@ -1,0 +1,4 @@
+Token requests: 2 consecutive requests
+Patient objects created: 2
+Reference update: first = null
+Expected explanation: first object may become eligible for garbage collection; second remains reachable.
