@@ -1,0 +1,7 @@
+Scenario: Community Health-Centre Appointment and Queue Management System
+Sample patient: P101, Anu, age 25
+Sample doctor: D101, General Medicine, fee Rs. 300.00
+Visit: walk-in or pre-booked appointment
+Priority order: Emergency > Senior citizen (age 60+) > Ordinary
+Token rule: unique per branch and service date
+Conflict rule: one active appointment per doctor/date/time
