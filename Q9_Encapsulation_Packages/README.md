@@ -1,21 +1,22 @@
 # Q9 – Encapsulation, Packages and Validation
 
 **Source layout:** `src/model`, `src/service`, `src/app`  
-**Purpose:** Separates domain objects, appointment service logic and the application entry point. Validates patient details, fees and appointment conflicts.
+**Classes:** Patient, Doctor, Appointment and Bill in `model`; AppointmentService in `service`; Main in `app`.
 
 ## Compile and run (PowerShell, JDK 21)
 ```powershell
-javac -d out src/model/Patient.java src/model/Appointment.java src/service/AppointmentService.java src/app/Main.java
+javac -d out src/model/Patient.java src/model/Doctor.java src/model/Appointment.java src/model/Bill.java src/service/AppointmentService.java src/app/Main.java
 java -cp out app.Main
 ```
 
 ## Sample input data
-See `data/sample-input.txt`. The application constructs a valid appointment and then attempts a conflicting appointment.
+See `data/sample-input.txt`. The application creates a valid patient, doctor, appointment and bill, then tests a duplicate booking, a negative fee and a blank patient ID.
 
 ## Verification checklist
-- Valid patient and appointment are accepted.
+- Valid patient, doctor, appointment and bill are accepted.
+- Blank IDs/names, invalid ages and negative fees are rejected by constructors.
 - Duplicate doctor/date/time booking is rejected.
-- Patient ID, name and age validation reject invalid values.
-- Fee validation rejects null or negative amounts.
+- Private fields are accessed through public getters and validated operations.
+- The source is separated into model, service and app packages.
 
 Capture your own terminal output after running the program. No execution screenshot is included yet.
