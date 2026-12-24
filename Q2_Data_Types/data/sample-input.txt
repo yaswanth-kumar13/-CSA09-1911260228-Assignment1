@@ -1,0 +1,14 @@
+patientId=P001
+age=65
+tokenNumber=1001
+appointmentDate=2027-01-05
+appointmentTime=09:30
+consultationFee=450.00
+paid=false
+consultationMode=IN_PERSON
+doctors:
+D101,Dr. Arun,General Medicine
+D102,Dr. Priya,Cardiology
+waitingLists:
+Doctor 1: P001,P003
+Doctor 2: P002
